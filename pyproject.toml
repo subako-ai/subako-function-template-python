@@ -1,0 +1,16 @@
+[project]
+name = "my-function"
+version = "0.0.0"
+requires-python = ">=3.14"
+# Runtime dependencies must be pure Python: the build refuses compiled wheels.
+dependencies = []
+
+[dependency-groups]
+dev = ["subako-function-sdk>=0.1.0", "pyright>=1.1.414"]
+
+[tool.uv]
+package = false
+
+[tool.pyright]
+typeCheckingMode = "strict"
+include = ["main.py"]
